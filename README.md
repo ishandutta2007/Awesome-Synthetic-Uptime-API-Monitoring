@@ -52,19 +52,19 @@ The global synthetic monitoring market is valued at approximately **$3.6B–$4.4
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** [![GitHub stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
+- **[Uptime Kuma](https://github.com/louislam/uptime-kuma)** [![GitHub_Stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
   **Self-hosted monitoring tool like Uptime Robot**—supports HTTP(s), TCP, Ping, DNS, Push, and Steam Game Server monitoring with a reactive UI, 90+ notification services, and multi-language status pages.
-- **[Upptime](https://github.com/upptime/upptime)** [![GitHub stars](https://img.shields.io/github/stars/upptime/upptime?style=social&color=white)](https://github.com/upptime/upptime/stargazers)  
+- **[Upptime](https://github.com/upptime/upptime)** [![GitHub_Stars](https://img.shields.io/github/stars/upptime/upptime?style=social&color=white)](https://github.com/upptime/upptime/stargazers)  
   **GitHub-powered uptime monitor and status page**—uses GitHub Actions for scheduled checks, GitHub Issues for incident reports, and GitHub Pages for a static status site with zero server infrastructure.
-- **[Gatus](https://github.com/TwiN/gatus)** [![GitHub stars](https://img.shields.io/github/stars/TwiN/gatus?style=social&color=white)](https://github.com/TwiN/gatus/stargazers)  
+- **[Gatus](https://github.com/TwiN/gatus)** [![GitHub_Stars](https://img.shields.io/github/stars/TwiN/gatus?style=social&color=white)](https://github.com/TwiN/gatus/stargazers)  
   **Automated developer-oriented status page**—monitors HTTP, ICMP, TCP, and DNS endpoints with custom conditions, alerting via Slack/PagerDuty/Discord/Teams, and Prometheus metrics.
-- **[OneUptime](https://github.com/oneuptime/oneuptime)** [![GitHub stars](https://img.shields.io/github/stars/oneuptime/oneuptime?style=social&color=white)](https://github.com/oneuptime/oneuptime/stargazers)  
+- **[OneUptime](https://github.com/oneuptime/oneuptime)** [![GitHub_Stars](https://img.shields.io/github/stars/oneuptime/oneuptime?style=social&color=white)](https://github.com/oneuptime/oneuptime/stargazers)  
   **Complete open-source observability platform**—combines synthetic uptime monitoring, status pages, incident management, on-call scheduling, logs, metrics, and OpenTelemetry traces.
-- **[Prometheus Blackbox Exporter](https://github.com/prometheus/blackbox_exporter)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/blackbox_exporter?style=social&color=white)](https://github.com/prometheus/blackbox_exporter/stargazers)  
+- **[Prometheus Blackbox Exporter](https://github.com/prometheus/blackbox_exporter)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/blackbox_exporter?style=social&color=white)](https://github.com/prometheus/blackbox_exporter/stargazers)  
   **Standard Prometheus exporter for blackbox probing**—probes endpoints over HTTP, HTTPS, DNS, TCP, ICMP, and gRPC, exposing metrics for Prometheus and Grafana alerting.
-- **[Statping-ng](https://github.com/statping-ng/statping-ng)** [![GitHub stars](https://img.shields.io/github/stars/statping-ng/statping-ng?style=social&color=white)](https://github.com/statping-ng/statping-ng/stargazers)  
+- **[Statping-ng](https://github.com/statping-ng/statping-ng)** [![GitHub_Stars](https://img.shields.io/github/stars/statping-ng/statping-ng?style=social&color=white)](https://github.com/statping-ng/statping-ng/stargazers)  
   **Lightweight status page and monitoring server**—written in Go with a built-in web UI, mobile app support, and notifications for Slack, Discord, email, and webhooks.
-- **[Uptime (kgantsov/uptime)](https://github.com/kgantsov/uptime)** [![GitHub stars](https://img.shields.io/github/stars/kgantsov/uptime?style=social&color=white)](https://github.com/kgantsov/uptime/stargazers)  
+- **[Uptime (kgantsov/uptime)](https://github.com/kgantsov/uptime)** [![GitHub_Stars](https://img.shields.io/github/stars/kgantsov/uptime?style=social&color=white)](https://github.com/kgantsov/uptime/stargazers)  
   **Self-hosted HTTP uptime monitoring service with REST API and React dashboard**—written in Go; polls HTTP endpoints, exposes Prometheus metrics at `/metrics`, stores state in SQLite, and sends Telegram alerts.
 - **[otel-net-prober](https://pypi.org/project/otel-net-prober/)**  
   **OpenTelemetry Synthetic Network & Service Prober**—executes asynchronous DNS, TCP, and HTTP(S) synthetic probes, emitting vendor-neutral OTel traces and golden-signal metrics over OTLP/gRPC with a turnkey Grafana stack.
