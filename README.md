@@ -1,6 +1,6 @@
 # Awesome-Synthetic-Uptime-API-Monitoring
 
-# Top Synthetic Uptime & API Monitoring Ecosystem
+## Top Synthetic Uptime & API Monitoring Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Global Probe Networks, Browser Journeys & Self-Hosted Check Engines*  
